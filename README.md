@@ -48,7 +48,7 @@ A skill moves here when a second repository needs it, and moves back into a repo
 | `refactoring` | you type it | Behaviour-preserving restructuring: pin the behaviour with a test, subtract before adding, migrate every caller |
 | `research` | Claude, when it fits | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo |
 | `retro` | you type it | Conduct a retrospective on a coding session |
-| `security-audit` | Claude, when it fits | Security guidance and vulnerability review for any code; a full audit only when asked |
+| `security-audit` | Claude, when it fits | Security guidance and vulnerability review for any code; a full audit only when asked. Its dependency check is the one step that sends data out (public package names and versions, to api.osv.dev and the package registries), and it asks first |
 | `tdd` | Claude, when it fits | Test-driven development |
 | `teach` | you type it | Teach the user a new skill or concept, within this workspace |
 | `to-spec` | you type it | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed |
