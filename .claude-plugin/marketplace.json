@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bardo-agent-skills",
+  "description": "The agent skills every Bardo repository shares.",
+  "owner": { "name": "Bardo", "url": "https://github.com/bardo-ttrpg" },
+  "plugins": [
+    {
+      "name": "bardo-dev",
+      "description": "Shared development skills for the bardo-ttrpg repositories: tests first, code review, debugging, design, planning, types, writing.",
+      "source": "./plugins/bardo-dev",
+      "category": "development"
+    }
+  ]
+}

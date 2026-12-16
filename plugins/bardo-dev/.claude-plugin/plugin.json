@@ -1,0 +1,9 @@
+{
+  "name": "bardo-dev",
+  "description": "Shared development skills for the bardo-ttrpg repositories: tests first, code review, debugging, design, planning, types, writing.",
+  "author": { "name": "Bardo", "url": "https://github.com/bardo-ttrpg" },
+  "homepage": "https://github.com/bardo-ttrpg/agent-skills",
+  "repository": "https://github.com/bardo-ttrpg/agent-skills",
+  "license": "MIT",
+  "keywords": ["skills", "tdd", "code-review", "typescript"]
+}
