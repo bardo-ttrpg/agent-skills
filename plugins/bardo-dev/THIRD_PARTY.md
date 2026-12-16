@@ -85,7 +85,7 @@ SOFTWARE.
 
 ## Cloudflare
 
-- `skills/security-audit/`: from https://github.com/cloudflare/security-audit-skill (`skills/security-audit/`), commit 0af7d42, unchanged
+- `skills/security-audit/`: from https://github.com/cloudflare/security-audit-skill (`skills/security-audit/`), commit 75b4314 (2026-12-14), unchanged
 
 MIT License
 
