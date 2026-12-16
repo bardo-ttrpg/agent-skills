@@ -1,6 +1,6 @@
 # Third-party skills
 
-Every skill in `plugins/bardo-dev/` is copied from another project, under that project's MIT licence, given in full below. Each is unchanged unless the list says otherwise. To update one, copy the new version from upstream and change its line here; never edit a copied skill in place.
+Every skill in `plugins/bardo-dev/` is copied from another project, under that project's MIT licence, given in full below, except `skills/refactoring/SKILL.md`, which is Bardo's own (MIT, `LICENSE` at the repository root). Each is unchanged unless the list says otherwise. To update one, copy the new version from upstream and change its line here; never edit a copied skill in place.
 
 ## Matt Pocock's skills
 
@@ -58,11 +58,38 @@ From pstack by Lauren Tan, published at https://github.com/poteto/plugins/tree/m
 - `skills/principle-type-system-discipline/`: commit 91be0f9 of poteto/plugins
 - `skills/unslop/`: commit 99559f2 of poteto/plugins
 - `skills/no-comments/` and `agents/comment-sicko.md`: cursor/plugins commit 0b46ec399d55f2829e88822998f53b84944837d3, with one change: `no-comments` starts the reviewer as `bardo-dev:comment-sicko`, the name Claude Code gives a plugin's agent. It also names pstack skills this plugin does not ship (`poteto-mode`, `/architect`, `/why`, two principle skills); those steps are guidance by name only.
+- `skills/refactoring/playbook.md`: cursor/plugins commit 0b46ec399d55f2829e88822998f53b84944837d3, from `pstack/skills/poteto-mode/playbooks/refactoring.md`, unchanged; the `SKILL.md` beside it is Bardo's own
 - `skills/typescript-best-practices/`: cursor/plugins commit 0b46ec399d55f2829e88822998f53b84944837d3, with one change: the `paths` frontmatter line is removed, because with `disable-model-invocation: true` it hid the skill from the `/` menu
 
 MIT License
 
 Copyright (c) 2026 Lauren Tan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Cloudflare
+
+- `skills/security-audit/`: from https://github.com/cloudflare/security-audit-skill (`skills/security-audit/`), commit 0af7d42, unchanged
+
+MIT License
+
+Copyright (c) 2025-2026 Cloudflare, Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
