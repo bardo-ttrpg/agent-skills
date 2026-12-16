@@ -22,7 +22,7 @@ A skill you type takes the plugin's name first: `/bardo-dev:tdd`, `/bardo-dev:no
 | Where | Skills |
 | --- | --- |
 | Here, shared | the table below |
-| [bardo-cli](https://github.com/bardo-ttrpg/bardo-cli) `.claude/skills/` | `effect-type-safety` (only bardo-cli uses Effect), `refactoring` (names bardo-cli's own commands) |
+| [bardo-cli](https://github.com/bardo-ttrpg/bardo-cli) `.claude/skills/` | `effect-type-safety` (only bardo-cli uses Effect) |
 | bardo-site `.claude/skills/` (kept local) | `impeccable`, `seo-audit`, `ai-seo`, `vercel-cli`, `deployments-cicd` (the web page and its hosting) |
 | homebrew-tap | none of its own |
 
@@ -45,8 +45,10 @@ A skill moves here when a second repository needs it, and moves back into a repo
 | `principle-boundary-discipline` | you type it | Apply when wiring validation, error handling, or framework adapters |
 | `principle-type-system-discipline` | you type it | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language |
 | `prototype` | Claude, when it fits | Build a throwaway prototype to answer a design question |
+| `refactoring` | you type it | Behaviour-preserving restructuring: pin the behaviour with a test, subtract before adding, migrate every caller |
 | `research` | Claude, when it fits | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo |
 | `retro` | you type it | Conduct a retrospective on a coding session |
+| `security-audit` | Claude, when it fits | Security guidance and vulnerability review for any code; a full audit only when asked |
 | `tdd` | Claude, when it fits | Test-driven development |
 | `teach` | you type it | Teach the user a new skill or concept, within this workspace |
 | `to-spec` | you type it | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed |
