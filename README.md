@@ -36,7 +36,7 @@ A skill moves here when a second repository needs it, and moves back into a repo
 | `codebase-design` | Claude, when it fits | Shared vocabulary for designing deep modules |
 | `diagnosing-bugs` | Claude, when it fits | Diagnosis loop for hard bugs and performance regressions |
 | `domain-modeling` | Claude, when it fits | Build and sharpen a project's domain model |
-| `grill-with-docs` | you type it | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go |
+| `grill-with-docs` | you type it | A relentless interview to sharpen a plan or design, which also creates docs (ADRs and glossary) as we go |
 | `grilling` | Claude, when it fits | Grill the user relentlessly about a plan, decision, or idea |
 | `handoff` | you type it | Compact the current conversation into a handoff document for another agent to pick up |
 | `implement` | you type it | Implement a piece of work based on a spec or set of tickets |
@@ -54,7 +54,7 @@ A skill moves here when a second repository needs it, and moves back into a repo
 | `triage` | you type it | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs |
 | `typescript-best-practices` | you type it | TypeScript best practices |
 | `unslop` | Claude, when it fits | Cut AI tells from any writing |
-| `wait-what` | you type it | Stop |
+| `wait-what` | you type it | Stop: the last message did not land, so re-pitch it |
 | `wayfinder` | you type it | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear |
 | `wizard` | Claude, when it fits | Generate an interactive bash wizard that walks a human through steps only they can perform |
 | `writing-for-agents` | Claude, when it fits | Writing documents for agents |
