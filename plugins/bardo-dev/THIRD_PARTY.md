@@ -57,7 +57,7 @@ From pstack by Lauren Tan, published at https://github.com/poteto/plugins/tree/m
 - `skills/principle-boundary-discipline/`: commit 45c66fd of poteto/plugins
 - `skills/principle-type-system-discipline/`: commit 91be0f9 of poteto/plugins
 - `skills/unslop/`: commit 99559f2 of poteto/plugins
-- `skills/no-comments/` and `agents/comment-sicko.md`: cursor/plugins commit 0b46ec399d55f2829e88822998f53b84944837d3
+- `skills/no-comments/` and `agents/comment-sicko.md`: cursor/plugins commit 0b46ec399d55f2829e88822998f53b84944837d3, with one change: `no-comments` starts the reviewer as `bardo-dev:comment-sicko`, the name Claude Code gives a plugin's agent. It also names pstack skills this plugin does not ship (`poteto-mode`, `/architect`, `/why`, two principle skills); those steps are guidance by name only.
 - `skills/typescript-best-practices/`: cursor/plugins commit 0b46ec399d55f2829e88822998f53b84944837d3, with one change: the `paths` frontmatter line is removed, because with `disable-model-invocation: true` it hid the skill from the `/` menu
 
 MIT License
