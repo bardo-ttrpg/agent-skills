@@ -51,6 +51,16 @@ A skill moves here when a second repository needs it, and moves back into a repo
 
 `agents/comment-sicko.md` is the reviewer that `no-comments` starts.
 
+## The agents
+
+Each agent has its model fixed, so the tier comes from the agent's name. They are this plugin's own files, not copies. Claude Code names them `bardo-dev:<name>`.
+
+| Agent | Model | What it does |
+| --- | --- | --- |
+| `reviewer` | Haiku | One read-only review of a branch or pull request that is ready, using `code-review` (Standards and Spec passes) |
+| `writer` | Haiku | Prose and documentation edits, with `unslop` and `writing-for-agents` preloaded |
+| `implementer` | Sonnet | Code across several files, secrecy or visibility work, and tasks the local worker failed twice, with `tdd` and the two principle skills preloaded |
+
 ## Licence
 
 The plugin files and this README are MIT (`LICENSE`). Every skill is copied from another MIT project: sources, commits and their licences are in `plugins/bardo-dev/THIRD_PARTY.md`.
