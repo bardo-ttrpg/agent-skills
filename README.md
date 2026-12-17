@@ -38,27 +38,15 @@ A skill moves here when a second repository needs it, and moves back into a repo
 | `domain-modeling` | Claude, when it fits | Build and sharpen a project's domain model |
 | `grill-with-docs` | you type it | A relentless interview to sharpen a plan or design, which also creates docs (ADRs and glossary) as we go |
 | `grilling` | Claude, when it fits | Grill the user relentlessly about a plan, decision, or idea |
-| `handoff` | you type it | Compact the current conversation into a handoff document for another agent to pick up |
-| `implement` | you type it | Implement a piece of work based on a spec or set of tickets |
 | `improve-codebase-architecture` | you type it | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick |
 | `no-comments` | you type it | Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints |
 | `principle-boundary-discipline` | you type it | Apply when wiring validation, error handling, or framework adapters |
 | `principle-type-system-discipline` | you type it | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language |
-| `prototype` | Claude, when it fits | Build a throwaway prototype to answer a design question |
 | `refactoring` | you type it | Behaviour-preserving restructuring: pin the behaviour with a test, subtract before adding, migrate every caller |
-| `research` | Claude, when it fits | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo |
-| `retro` | you type it | Conduct a retrospective on a coding session |
 | `security-audit` | Claude, when it fits | Security guidance and vulnerability review for any code; a full audit only when asked. Its dependency check is the one step that sends data out (public package names and versions, to api.osv.dev and the package registries), and it asks first |
 | `tdd` | Claude, when it fits | Test-driven development |
-| `teach` | you type it | Teach the user a new skill or concept, within this workspace |
-| `to-spec` | you type it | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed |
-| `to-tickets` | you type it | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker) |
-| `triage` | you type it | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs |
 | `typescript-best-practices` | you type it | TypeScript best practices |
 | `unslop` | Claude, when it fits | Cut AI tells from any writing |
-| `wait-what` | you type it | Stop: the last message did not land, so re-pitch it |
-| `wayfinder` | you type it | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear |
-| `wizard` | Claude, when it fits | Generate an interactive bash wizard that walks a human through steps only they can perform |
 | `writing-for-agents` | Claude, when it fits | Writing documents for agents |
 
 `agents/comment-sicko.md` is the reviewer that `no-comments` starts.

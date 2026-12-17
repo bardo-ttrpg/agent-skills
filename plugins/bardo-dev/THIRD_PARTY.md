@@ -12,20 +12,8 @@ From https://github.com/mattpocock/skills. The commit is the one that introduced
 - `skills/domain-modeling/`: commit 64dedfb
 - `skills/grill-with-docs/`: commit 447ca70
 - `skills/grilling/`: commit 72188b2
-- `skills/handoff/`: commit 4536c43
-- `skills/implement/`: commit f56eded
 - `skills/improve-codebase-architecture/`: commit 1429e4d
-- `skills/prototype/`: commit 328fd0e
-- `skills/research/`: commit 00b200f
-- `skills/retro/`: commit b6bfc4e
 - `skills/tdd/`: commit 5bcbaba
-- `skills/teach/`: commit 6227b3e
-- `skills/to-spec/`: commit 5c89081
-- `skills/to-tickets/`: commit 255351f
-- `skills/triage/`: commit d80fa0f
-- `skills/wait-what/`: commit f5533fe
-- `skills/wayfinder/`: commit e007eb3
-- `skills/wizard/`: commit cde999f
 - `skills/writing-for-agents/`: commit 3216582
 
 MIT License
