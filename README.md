@@ -13,7 +13,7 @@ claude plugin marketplace add bardo-ttrpg/agent-skills
 claude plugin install bardo-dev@bardo-agent-skills
 ```
 
-The plugin is then on in every folder you open with Claude Code, every Bardo repository and worktree included. bardo-cli's and bardo-site's `.claude/settings.json` also name it, so Claude Code offers to install it when you open one of them without it. Get new versions with `claude plugin marketplace update bardo-agent-skills`, or turn on auto-update in `/plugin`.
+The plugin is then on in every folder you open with Claude Code, every Bardo repository and worktree included. bardo-cli's, bardo-site's and homebrew-tap's `.claude/settings.json` also name it, so Claude Code offers to install it when you open one of them without it. Get new versions with `claude plugin marketplace update bardo-agent-skills`, or turn on auto-update in `/plugin`.
 
 A skill you type takes the plugin's name first: `/bardo-dev:tdd`, `/bardo-dev:no-comments`. Claude picks the others when they fit, by their description.
 
@@ -42,25 +42,29 @@ A skill moves here when a second repository needs it, and moves back into a repo
 | `no-comments` | you type it | Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints |
 | `principle-boundary-discipline` | you type it | Apply when wiring validation, error handling, or framework adapters |
 | `principle-type-system-discipline` | you type it | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language |
+| `managing-skills` | Claude, when it fits | Where a skill goes (this plugin, one repository, or `~/.claude/skills/`), and how to add, update or move one |
 | `refactoring` | you type it | Behaviour-preserving restructuring: pin the behaviour with a test, subtract before adding, migrate every caller |
 | `security-audit` | Claude, when it fits | Security guidance and vulnerability review for any code; a full audit only when asked. Its dependency check is the one step that sends data out (public package names and versions, to api.osv.dev and the package registries), and it asks first |
 | `tdd` | Claude, when it fits | Test-driven development |
 | `typescript-best-practices` | you type it | TypeScript best practices |
 | `unslop` | Claude, when it fits | Cut AI tells from any writing |
+| `worktrees` | Claude, when it fits | Create, push, move and remove a worktree under `~/projects/.worktrees` |
 | `writing-for-agents` | Claude, when it fits | Writing documents for agents |
 
 `agents/comment-sicko.md` is the reviewer that `no-comments` starts.
 
 ## The agents
 
-Each agent has its model fixed, so the tier comes from the agent's name. They are this plugin's own files, not copies. Claude Code names them `bardo-dev:<name>`.
+Each agent has its model fixed. They are this plugin's own files, not copies. Claude Code names them `bardo-dev:<name>`.
 
 | Agent | Model | What it does |
 | --- | --- | --- |
-| `reviewer` | Haiku | One read-only review of a branch or pull request that is ready, using `code-review` (Standards and Spec passes) |
-| `writer` | Haiku | Prose and documentation edits, with `unslop` and `writing-for-agents` preloaded |
-| `implementer` | Sonnet | Code across several files, secrecy or visibility work, and tasks the local worker failed twice, with `tdd` and the two principle skills preloaded |
+| `implementer` | Sonnet | A planned code change in its own worktree, beside the main session, with `tdd` and the two principle skills preloaded |
+| `reviewer` | Sonnet | One read-only review of a branch or pull request that is ready, using `code-review` (Standards and Spec passes); runs each finding |
+| `writer` | Haiku | Small prose and documentation edits, with `unslop` and `writing-for-agents` preloaded; only when you ask for it |
+
+An agent's `model` applies only while `CLAUDE_CODE_SUBAGENT_MODEL_FORCE` is unset.
 
 ## Licence
 
-The plugin files and this README are MIT (`LICENSE`). Every skill is copied from another MIT project: sources, commits and their licences are in `plugins/bardo-dev/THIRD_PARTY.md`.
+The plugin files and this README are MIT (`LICENSE`). Every skill but `refactoring`, `worktrees` and `managing-skills` (Bardo's own) is copied from another MIT project: sources, commits and their licences are in `plugins/bardo-dev/THIRD_PARTY.md`.
