@@ -1,6 +1,6 @@
 ---
 name: writer
-description: Haiku writer for prose and documentation edits (README, AGENTS.md, guides, change notes, pull request bodies). Not for code.
+description: Haiku writer for small prose and documentation edits (README, AGENTS.md, guides, change notes, pull request bodies). Start it only when the user asks for Haiku or for the writer. Not for code.
 model: haiku
 tools: Read, Edit, Write, Grep, Glob, Bash
 skills:

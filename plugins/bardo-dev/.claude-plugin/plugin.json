@@ -1,6 +1,6 @@
 {
   "name": "bardo-dev",
-  "description": "Shared development skills for the bardo-ttrpg repositories: tests first, code review, debugging, design, planning, types, writing.",
+  "description": "Shared Claude Code skills and agents for the bardo-ttrpg repositories: tests first, code review, debugging, design, planning, types, writing, worktrees.",
   "author": { "name": "Bardo", "url": "https://github.com/bardo-ttrpg" },
   "homepage": "https://github.com/bardo-ttrpg/agent-skills",
   "repository": "https://github.com/bardo-ttrpg/agent-skills",

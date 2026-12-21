@@ -1,10 +1,10 @@
 # Third-party skills
 
-Every skill in `plugins/bardo-dev/` is copied from another project, under that project's MIT licence, given in full below, except `skills/refactoring/SKILL.md`, which is Bardo's own (MIT, `LICENSE` at the repository root). Each is unchanged unless the list says otherwise. To update one, copy the new version from upstream and change its line here; never edit a copied skill in place.
+Every skill in `plugins/bardo-dev/` is copied from another project, under that project's MIT licence, given in full below, except `skills/refactoring/SKILL.md`, `skills/worktrees/` and `skills/managing-skills/`, which are Bardo's own (MIT, `LICENSE` at the repository root). Each is unchanged unless the list says otherwise. To update one, copy the new version from upstream and change its line here; never edit a copied skill in place.
 
 ## Matt Pocock's skills
 
-From https://github.com/mattpocock/skills. The commit is the one that introduced the version copied here.
+From https://github.com/mattpocock/skills. The commit is the one that introduced the version copied here. Each skill's `agents/openai.yaml` (Codex metadata) is left out: this plugin is for Claude Code only.
 
 - `skills/code-review/`: commit 793bb19
 - `skills/codebase-design/`: commit 3216582
