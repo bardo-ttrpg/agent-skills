@@ -32,19 +32,19 @@ A skill moves here when a second repository needs it, and moves back into a repo
 
 | Skill | Who starts it | What it does |
 | --- | --- | --- |
-| `code-review` | Claude, when it fits | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?) |
+| `code-review` | Claude, when it fits | Review changes since a fixed point against repo standards and the spec |
 | `codebase-design` | Claude, when it fits | Shared vocabulary for designing deep modules |
 | `diagnosing-bugs` | Claude, when it fits | Diagnosis loop for hard bugs and performance regressions |
 | `domain-modeling` | Claude, when it fits | Build and sharpen a project's domain model |
-| `grill-with-docs` | you type it | A relentless interview to sharpen a plan or design, which also creates docs (ADRs and glossary) as we go |
+| `grill-with-docs` | you type it | Interview that stress-tests a plan and writes ADRs and glossary |
 | `grilling` | Claude, when it fits | Grill the user relentlessly about a plan, decision, or idea |
-| `improve-codebase-architecture` | you type it | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick |
+| `improve-codebase-architecture` | you type it | HTML report of deepening opportunities, then grill one |
 | `no-comments` | you type it | Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints |
 | `principle-boundary-discipline` | you type it | Apply when wiring validation, error handling, or framework adapters |
 | `principle-type-system-discipline` | you type it | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language |
 | `managing-skills` | Claude, when it fits | Where a skill goes (this plugin, one repository, or `~/.claude/skills/`), and how to add, update or move one |
 | `refactoring` | you type it | Behaviour-preserving restructuring: pin the behaviour with a test, subtract before adding, migrate every caller |
-| `security-audit` | Claude, when it fits | Security guidance and vulnerability review for any code; a full audit only when asked. Its dependency check is the one step that sends data out (public package names and versions, to api.osv.dev and the package registries), and it asks first |
+| `security-audit` | Claude, when it fits | Security review; full audit only when asked; asks before sending package names to registries |
 | `tdd` | Claude, when it fits | Test-driven development |
 | `typescript-best-practices` | you type it | TypeScript best practices |
 | `unslop` | Claude, when it fits | Cut AI tells from any writing |
