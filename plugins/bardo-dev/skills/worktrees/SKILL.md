@@ -10,8 +10,8 @@ One worktree per branch, at `~/projects/.worktrees/<repo>/<name>`. The clones in
 ## Create
 
 1. `git -C ~/projects/<repo> fetch origin`
-2. `git -C ~/projects/<repo> worktree add -b <branch> ~/projects/.worktrees/<repo>/<name> origin/main`
-3. If the repo has a `package.json`: `pnpm install --frozen-lockfile --offline` in the worktree (seconds, from the local store).
+2. `git -C ~/projects/<repo> worktree add --no-track -b <branch> ~/projects/.worktrees/<repo>/<name> origin/main`
+3. If the repo has a `package.json`: `pnpm install --frozen-lockfile --offline` in the worktree (seconds, from the local store). If the store lacks a package, run it again without `--offline`.
 
 ## First push
 
@@ -24,5 +24,5 @@ One worktree per branch, at `~/projects/.worktrees/<repo>/<name>`. The clones in
 ## Remove, after the PR merges
 
 1. `git -C ~/projects/<repo> fetch origin`
-2. `git -C ~/projects/<repo> merge-base --is-ancestor <branch> origin/main`. If it fails, stop: the branch is not merged.
+2. In the worktree: `gh pr view <branch> --json state,baseRefName,headRefOid` and `git rev-parse <branch>`. Go on only if the state is `MERGED`, the base is `main` and `headRefOid` is that commit; otherwise stop. This also covers squash and rebase merges.
 3. `git worktree remove <path>`, then `git -C ~/projects/<repo> branch -D <branch>`.

@@ -22,7 +22,7 @@ A skill you type takes the plugin's name first: `/bardo-dev:tdd`, `/bardo-dev:no
 | Where | Skills |
 | --- | --- |
 | Here, shared | the table below |
-| [bardo-cli](https://github.com/bardo-ttrpg/bardo-cli) `.claude/skills/` | `effect-type-safety` (only bardo-cli uses Effect) |
+| [bardo-cli](https://github.com/bardo-ttrpg/bardo-cli) `.claude/skills/` | `changelog-note`, `effect-type-safety`, `ready-to-merge` |
 | bardo-site `.claude/skills/` (kept local) | `impeccable`, `seo-audit`, `ai-seo`, `vercel-cli`, `deployments-cicd` (the web page and its hosting) |
 | homebrew-tap | none of its own |
 
@@ -59,7 +59,7 @@ Each agent has its model fixed. They are this plugin's own files, not copies. Cl
 
 | Agent | Model | What it does |
 | --- | --- | --- |
-| `implementer` | Sonnet | A planned code change in its own worktree, beside the main session, with `tdd` and the two principle skills preloaded |
+| `implementer` | Sonnet | A planned code change in its own worktree, beside the main session, with `tdd` preloaded |
 | `reviewer` | Sonnet | One read-only review of a branch or pull request that is ready, using `code-review` (Standards and Spec passes); runs each finding |
 | `writer` | Haiku | Small prose and documentation edits, with `unslop` and `writing-for-agents` preloaded; only when you ask for it |
 
