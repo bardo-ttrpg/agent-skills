@@ -25,4 +25,5 @@ One worktree per branch, at `~/projects/.worktrees/<repo>/<name>`. The clones in
 
 1. `git -C ~/projects/<repo> fetch origin`
 2. In the worktree: `gh pr view <branch> --json state,baseRefName,headRefOid` and `git rev-parse <branch>`. Go on only if the state is `MERGED`, the base is `main` and `headRefOid` is that commit; otherwise stop. This also covers squash and rebase merges.
-3. `git worktree remove <path>`, then `git -C ~/projects/<repo> branch -D <branch>`.
+3. `git -C <path> status --short --ignored`. Removing the worktree deletes these files for good, ignored ones too: copy out anything a command cannot recreate (`.env`, `private/`, notes).
+4. `git worktree remove <path>`, then `git -C ~/projects/<repo> branch -D <branch>`.
